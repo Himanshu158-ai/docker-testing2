@@ -11,6 +11,34 @@ app.get("/", (req, res) => {
   res.send("Hello World!");
 });
 
+app.get("/users", (req, res) => {
+  res.json([
+    {
+      id: 1,
+      name: "Himanshu",
+    },
+    {
+      id: 2,
+      name: "Sagar",
+    },
+    {
+      id: 3,
+      name: "Jatin",
+    },
+    {
+      id: 4,
+      name: "Hitesh",
+    },
+    {
+      id: 5,
+      name: "Manish",
+    },
+    {
+      id: 6,
+      name: "Vipul",  
+    }
+  ]);
+});
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
