@@ -20,11 +20,11 @@ const App = () => {
   return (
     <>
       <div>App from Docker-compose and it is working now.</div>
-      <div>
+      <ul>
         {users?.map((item) => (
-          <div key={item.id}>{item.name}</div>
+          <li key={item.id}>{item.name}</li>
         ))}
-      </div>
+      </ul>
     </>
   )
 }
