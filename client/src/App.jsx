@@ -10,7 +10,7 @@ const App = () => {
 
   const getUsers = async () => {
     try {
-      const res = await axios.get("http://localhost:3000/users");
+      const res = await axios.get("/users");
       console.log(res.data);
       setusers(res.data);
     } catch (error) {

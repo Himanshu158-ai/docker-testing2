@@ -45,6 +45,10 @@ app.get("/health", (req, res) => {
   res.send("OK");
 });
 
+app.get("*name",(req,res)=>{
+  res.sendFile("./public/index.html",{root:__dirname})
+})
+
 
 app.listen(PORT, () => {
   console.log(`Server running on port ${PORT}`);
